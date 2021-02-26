@@ -3,22 +3,21 @@ Coming soon
 
 ### A- To do list
 
-- [x] remnoving barbage html and css
-- [ ] **creating the doc** **high**
-- [ ] important cache **priority high**
+- [x] removing garbage html and css
+- [x] creating the doc
+- [ ] important cache **priority VERY high**
 - [ ] index 10 per page
 - [ ] Cors testing the setup
-- [ ] testing version api as variable???
 - [ ] adding **INITIALIZE** to lunches controller **medium**
 - [ ] test update and destroy
-- [x] **FACTORING** **high**
+- [x] REFACTORING
 - [ ] destroy and update
 - [x] validation of model
 - [x] HEROKU
 - [ ] **HEROKU pipeline** **low**
-- [x] add the distances to the restaruatns ouput to have a better vieuw of choossen restaruent **priority high**
+- [x] add the distances to the restaurateurs ouput to have a better vieuw of choossen restaruent 
 - [ ] adding cass and modul **priority medium**
-- [x] change string into integer in schemas **priority medium**
+- [x] change string into integer in schema **priority medium**
 
 ### B- Reminder
 
