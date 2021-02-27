@@ -18,6 +18,7 @@ Coming soon
 - [x] add the distances to the restaurateurs ouput to have a better vieuw of choossen restaruent 
 - [ ] adding cass and modul **priority medium**
 - [x] change string into integer in schema **priority medium**
+- [ ] Read description forspeeling ;istakes, cleaning the api **priority high**
 
 ### B- Reminder
 
