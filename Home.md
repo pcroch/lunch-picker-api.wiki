@@ -11,7 +11,8 @@ Coming soon
 - [ ] index 10 per page
 - [ ] Cors testing the setup
 - [ ] adding **INITIALIZE** to lunches controller **medium**
-- [ ] test update and destroy
+- [x] destroy
+- [ ] test update
 - [x] REFACTORING
 - [x] destroy
 - [ ] update
