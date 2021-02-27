@@ -25,4 +25,6 @@ Coming soon
 - [ ] Read description for spelling mistakes, cleaning the api **priority high**
 - [ ] controller validation if attendees is empty or taste is empty **priority VERY high**
 - [ ] **Authentication: how to explain in proper English see video le wagon**
+- [ ] **explaining why no authO for show and index**
+
 
