@@ -20,7 +20,8 @@ Coming soon
 - [x] add the distances to the restaurateurs ouput to have a better vieuw of choossen restaruent 
 - [ ] adding cass and modul **priority medium**
 - [x] change string into integer in schema **priority medium**
-- [ ] Read description forspeeling ;istakes, cleaning the api **priority high**
+- [ ] Read description forspelling ;mistakes, cleaning the api **priority high**
+- [ ] controller validation if atteendes is empty or taste is empty **priority VERY high**
 
 ### B- Reminder
 
