@@ -7,13 +7,14 @@ Coming soon
 
 - [x] removing garbage html and css
 - [x] creating the doc
-- [ ] important cache **priority VERY high**
+- [x] important cache **priority VERY high**
 - [ ] index 10 per page
 - [ ] Cors testing the setup
 - [ ] adding **INITIALIZE** to lunches controller **medium**
 - [ ] test update and destroy
 - [x] REFACTORING
-- [ ] destroy and update
+- [x] destroy
+- [ ] update
 - [x] validation of model
 - [x] HEROKU
 - [ ] **HEROKU pipeline** **low**
@@ -22,6 +23,7 @@ Coming soon
 - [x] change string into integer in schema **priority medium**
 - [ ] Read description forspelling ;mistakes, cleaning the api **priority high**
 - [ ] controller validation if atteendes is empty or taste is empty **priority VERY high**
+- [ ] **Authentication: how to explain in proepr engilish see video le wagon**
 
 ### B- Reminder
 
