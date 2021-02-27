@@ -9,8 +9,8 @@ Coming soon
 - [x] creating the doc
 - [x] important cache **priority VERY high**
 - [ ] index 10 per page
-- [ ] Cors testing the setup
-- [ ] adding **INITIALIZE** to lunches controller **medium**
+- [ ] Cors implementing and testing the setup **medium**
+- [ ] adding **INITIALIZE** to lunches controller
 - [x] destroy
 - [ ] test update
 - [x] REFACTORING
@@ -20,15 +20,9 @@ Coming soon
 - [x] HEROKU
 - [ ] **HEROKU pipeline** **low**
 - [x] add the distances to the restaurateurs ouput to have a better vieuw of choossen restaruent 
-- [ ] adding cass and modul **priority medium**
+- [ ] adding cass and modul **medium**
 - [x] change string into integer in schema **priority medium**
-- [ ] Read description forspelling ;mistakes, cleaning the api **priority high**
-- [ ] controller validation if atteendes is empty or taste is empty **priority VERY high**
-- [ ] **Authentication: how to explain in proepr engilish see video le wagon**
+- [ ] Read description for spelling mistakes, cleaning the api **priority high**
+- [ ] controller validation if attendees is empty or taste is empty **priority VERY high**
+- [ ] **Authentication: how to explain in proper English see video le wagon**
 
-### B- Reminder
-
-- [ ] n to n test cases ? mocke test case for unit testing
-- [ ] pipeline test case
-- [ ]  better shouw id
-- [ ]  double checked the vliadation of model and controller just in case i forgot something
